@@ -189,9 +189,7 @@ function saveAlbum(album) {
     else {
         showMessage(`ℹ️   ${savedAlbum.title} er allerede lagret under Min musikk`);
     }
-    
-
-    console.log(savedAlbum);
+       
 }
 
     // LOADING SAVED ALBUMS FROM LOCAL STORAGE //
@@ -257,7 +255,6 @@ function createSavedAlbumElement(album) {
     }   
 
     albumStatus.addEventListener("change", function() {
-        console.log(albumStatus.value);
         const newStatus = albumStatus.value;
 
         const savedAlbums = JSON.parse(localStorage.getItem("savedAlbums"));
