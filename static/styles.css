@@ -620,13 +620,23 @@ header {
 
     .saved-album-info {
     align-items: center;
+    text-align: center;
 }
 
     .saved-album-actions {
     gap: 15px;
 }
 
+    .album-info {
+        text-align: center;
+        align-items: center;
+    }   
 
+    .album-title {
+        overflow-wrap: anywhere;
+        
+    }
+    
     /* Login Section */
 
     .login-form-group {
