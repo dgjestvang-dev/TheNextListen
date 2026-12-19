@@ -16,6 +16,7 @@ html {
 /* DIALOG STYLES */
 
 #message-container {
+    display: none;
     position: fixed;
     top: 22%;
     left: 50%;
@@ -28,6 +29,11 @@ html {
     z-index: 9999;
     
 }
+
+#message-container.visible {
+    display: block;
+}
+
 
 #confirm-dialog {
     display: none;
@@ -62,18 +68,12 @@ html {
 }
 
 
-#message-container {
-    display: none;
-}
-#message-container.visible {
-    display: block;
-}
+
 
 /* GENERAL STYLES */
 
 body    {
     background-color: #121212;
-    /*background-color: gray ;*/
     margin: 0;
     padding: 0;
     font-family: 'Inter', sans-serif;
@@ -175,7 +175,6 @@ h2 {
 }
 
 .secondary-btn:focus {
-    outline: none;
     outline: 2px solid #E700D0;
     outline-offset: 2px;
 }
@@ -199,7 +198,6 @@ h2 {
 }
 
 .alternative-btn:focus {
-    outline: none;
     outline: 2px solid #E700D0;
     outline-offset: 2px;
 }
@@ -243,9 +241,27 @@ nav a:hover {
 
 /* Discover Section Styles */
 
+.discover-intro h3,
+.discover-intro p {
+    margin: 0;
+}
+
+
+.discover-intro h2 {
+    opacity: 80%;
+}
+
+.discover-intro h3 {
+    margin-top: 20px;
+    color: #E700D0;
+    font-style: italic;
+    font-size: 24px;
+    
+}
+
+
 .discover-intro {
     color: #FFF;
-    opacity: 80%;
     text-align: center;
     padding: 20px;
     font-size: 20px;
@@ -255,8 +271,11 @@ nav a:hover {
 
 
 .discover-intro p {
-    margin: 0 0 40px 0;
+    margin: 0 0 20px 0;
+    opacity: 80%;
+    font-size: 18px;
 }
+
 
 .discover-search-section {
     display: flex;
@@ -389,7 +408,6 @@ nav a:hover {
     transition: transform 0.3s ease;
     color: #FFF;
     
-   /* border: 1px solid #E700D0; */    
     max-width: 1420px;
     margin: 0 auto;
 }
@@ -406,8 +424,6 @@ nav a:hover {
     color: #FFF;
     
     flex: 0 0 410px;
-    
-    /*border: 1px solid lime; */
 }
 
 .album-card:hover {
@@ -427,12 +443,6 @@ nav a:hover {
     flex: 1;
     flex-direction: column;
     margin: 10px;
-
-    /*border: 1px solid red; */
-}
-
-
-.saved-album-info {
     margin-left: 15px; 
 }
 
@@ -478,7 +488,6 @@ nav a:hover {
     
     gap: 10px;
     padding: 20px;
-    /*border: solid 1px red; */ 
 }
 
 .login-form-group {
@@ -488,7 +497,6 @@ nav a:hover {
     margin: 0 auto;
     width: 500px;
     padding: 10px;
-    /*border: solid 1px rgb(55, 0, 255);   */  
 }
 
 .login-form-inputfield {
@@ -498,7 +506,6 @@ nav a:hover {
     align-items: center;
     padding: 5px;
     gap: 20px;
-    /*border: solid 1px rgb(229, 255, 0); */ 
 }
 
 .login-form-inputfield label {
@@ -523,7 +530,6 @@ nav a:hover {
     border-color: #E700D0;
     border-style: solid;
     border-width: 0 0 2px 0;
-    /*box-shadow: 0 0 10px #E700D0; */
     transition: border-color 0.3s ease;
 }
 
@@ -587,15 +593,6 @@ header {
         
     }
 
-    .site-logo {
-        font-size: 32px;
-    }
-
-    .site-logo svg {
-        height: 50px;
-        width: 50px;
-    }
-
     .mymusic-section {
         padding: 0px 10px;
     }
@@ -656,8 +653,6 @@ header {
     flex-direction: column;
     gap: 10px;
     padding: 10px;
-    
-    /*border: solid 1px red; */   
 }
 }
 

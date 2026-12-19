@@ -16,6 +16,15 @@ if (albumSearchInput) {
 });
 }   
 
+const loginForm = document.querySelector(".login-form");
+
+if (loginForm) {
+    loginForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+        showMessage("Innlogging er ikke tilgjengelig ennå.");
+    });
+}
+
 
 //API FUNCTIONS//
 
@@ -57,11 +66,6 @@ function searchAlbums(searchTerm) {
 
 //Message Functions
 
-function showConfirmDialog() {
-
-    const confirmDialog = document.getElementById("confirm-dialog");
-    confirmDialog.classList.add("visible");
-}
 
 function hideConfirmDialog() {
     const confirmDialog = document.getElementById("confirm-dialog");
@@ -92,8 +96,7 @@ function showConfirmDialog(albumTitle) {
     confirmMessage.textContent = `Er du sikker på at du vil fjerne "${albumTitle}" fra min musikk?`;
     
     confirmDialog.classList.add("visible");
-
-    
+  
 }
 
 
@@ -206,8 +209,6 @@ function saveAlbum(album) {
     // LOADING SAVED ALBUMS FROM LOCAL STORAGE //
 function loadSavedAlbums() {
     
-    const savedAlbumsContainer = document.getElementById("saved-albums");
-
     const checkingOutNowContainer = document.getElementById("checking-out-now");
     const willCheckOutContainer = document.getElementById("will-check-out");
     const checkedOutContainer = document.getElementById("checked-out"); 
