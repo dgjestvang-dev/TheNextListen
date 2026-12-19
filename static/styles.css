@@ -330,6 +330,13 @@ nav a:hover {
     
 }
 
+.no-results {
+    text-align: center;
+    color: #FFF;
+    opacity: 80%;
+    font-size: 18px;
+    margin: 20px 0;
+}
 
 
 /* My Music Section Styles */

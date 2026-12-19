@@ -25,7 +25,12 @@ function searchAlbums(searchTerm) {
     }
 
     fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(searchTerm)}&entity=album`)
-            .then(response => response.json())
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return response.json();
+            })
             .then(data => {
                 albumResultsContainer.innerHTML = "";
                     
@@ -36,10 +41,16 @@ function searchAlbums(searchTerm) {
                 
                 }); 
 
+                if (filteredAlbums.length === 0) {
+                    albumResultsContainer.innerHTML = "<p class='no-results'>Ingen album funnet.</p>";
+                    return;
+                }
+    
                 renderAlbums(filteredAlbums);
 
             })
             .catch(error => {
+                albumResultsContainer.innerHTML = "<p class='no-results'>Kunne ikke hente album. Prøv igjen senere.</p>";
                 console.error("Error fetching albums:", error);
             });   
     }
