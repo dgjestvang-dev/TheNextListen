@@ -1,5 +1,8 @@
 # TheNextListen
 
+-Skoleinnlevering – PRO1001
+Versjonen som leveres til vurdering, ligger i branchen school-submission. Videreutvikling av applikasjonen vil foregå i main.
+
 - Hva er TheNextListen?
 TheNextListen er en musikktjeneste for å holde oversikt over album man ønsker å sjekke ut.
 På sikt vil tjenesten også utvides med funksjonalitet for å dele album med venner gjennom en egen feed.
